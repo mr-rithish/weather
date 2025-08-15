@@ -1,0 +1,76 @@
+*{
+    font-family: Assistant, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+body{
+    background-image: url(https://images.pexels.com/photos/754419/pexels-photo-754419.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.container{
+    border-radius: 10px;
+    width: 350px;
+    background-color: rgba(255 ,255 ,255 ,0.2);
+    backdrop-filter: blur(8px);
+    margin: 130px 37%;
+    position: fixed;
+}
+nav{
+    padding: 30px ;
+    display: flex;
+    justify-content: space-around;
+    
+}
+#search{
+    outline: 0  ;
+    border: 0px;
+    width: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background-color: antiquewhite; */
+    border-radius: 100%;
+    cursor: pointer;
+}
+input{
+    font-weight: 500;
+    padding:   5px  15px;
+    outline: 0;
+    border-radius: 20px;
+    height: 30px;
+    border: 0px;
+}
+.weather{
+    padding-top: 20px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.details{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;  
+    padding:30px 0;
+}
+.details img{
+    width: 40px;
+    height: 40px;
+    padding-right: 10px;
+}
+.details p{
+    margin: 0;
+    font-weight: 500;
+}
+#humidity{
+    display: flex;
+}
+#wind{
+    display: flex;
+}
+.weather h1{
+    margin: 0;
+    padding: 0%;
+    font-size: 60px;
+    font-weight: 500;
+}
